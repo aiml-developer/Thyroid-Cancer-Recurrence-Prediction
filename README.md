@@ -203,6 +203,8 @@ When the Streamlit app is running, it provides three main tabs.
      - Uses the loaded pipeline (`thyroid_model.pkl`) to generate a prediction.  
      - Optionally displays class probabilities if `predict_proba` is available.  
 
+<video src="https://github.com/user-attachments/assets/9ff29cd1-3ac9-4e59-9d23-a7909ccd4209" controls width="700"></video>
+
 ---
 
 ## Conclusion
